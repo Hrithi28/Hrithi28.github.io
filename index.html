@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hrithika S — Full Stack Developer Portfolio" />
+  <meta name="author" content="Hrithika S" />
+
+  <!-- Open Graph — looks great when shared on WhatsApp / LinkedIn -->
+  <meta property="og:title"       content="Hrithika S — Developer Portfolio" />
+  <meta property="og:description" content="Full Stack Developer | Web & SQL Internship Projects" />
+  <meta property="og:type"        content="website" />
+
+  <title>Hrithika S | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ══════════ HEADER ══════════ -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#home" class="logo">
+          <span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about"    class="nav-link">About</a></li>
+          <li><a href="#skills"   class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact"  class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-text">
+            <div class="hero-greeting">
+              <span class="greeting-dot"></span>
+              Available for opportunities
+            </div>
+            <h1 class="hero-name">
+              Hi, I'm<br />
+              <span class="name-highlight">Hrithika S</span>
+            </h1>
+            <div class="hero-role">
+              <span class="role-prefix">I build</span>
+              <span class="role-words" id="roleWords">web apps</span>
+            </div>
+            <p class="hero-bio">
+              Full Stack Developer &amp; SQL enthusiast currently completing a
+              web development + SQL internship. I love turning ideas into
+              fast, accessible, and beautiful digital experiences.
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">View My Work</a>
+              <a href="#contact"  class="btn btn-outline">Hire Me</a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-ghost">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-hidden="true">
+            <div class="code-window">
+              <div class="code-window-bar">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="code-filename">portfolio.js</span>
+              </div>
+              <pre class="code-body"><span class="c-kw">const</span> <span class="c-var">hrithika</span> = {
+  <span class="c-key">name</span>:     <span class="c-str">"Hrithika S"</span>,
+  <span class="c-key">role</span>:     <span class="c-str">"Full Stack Dev"</span>,
+  <span class="c-key">location</span>: <span class="c-str">"Chennai, India"</span>,
+  <span class="c-key">skills</span>: [
+    <span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JS"</span>,
+    <span class="c-str">"Node.js"</span>, <span class="c-str">"MySQL"</span>
+  ],
+  <span class="c-key">available</span>: <span class="c-bool">true</span>,
+  <span class="c-fn">hire</span>: () <span class="c-kw">=&gt;</span> <span class="c-str">"Let's build!"</span>
+};</pre>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- ══════════ ABOUT ══════════ -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-info">
+            <p class="section-label">About Me</p>
+            <h2 class="section-title">Passionate about<br /><em>clean, functional code</em></h2>
+            <p class="about-text">
+              I'm a self-driven developer currently doing a dual internship in
+              <strong>Web Development</strong> and <strong>SQL Development</strong>.
+              Every project I build is an opportunity to learn something new —
+              from crafting pixel-perfect UIs to designing normalized databases.
+            </p>
+            <p class="about-text">
+              When I'm not coding, I'm exploring new tech, contributing to
+              open source, or reading about system design.
+            </p>
+            <div class="about-stats">
+              <div class="astat">
+                <span class="astat-num">10+</span>
+                <span class="astat-lbl">Tasks completed</span>
+              </div>
+              <div class="astat">
+                <span class="astat-num">2</span>
+                <span class="astat-lbl">Internships</span>
+              </div>
+              <div class="astat">
+                <span class="astat-num">100%</span>
+                <span class="astat-lbl">Commitment</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-badges">
+            <div class="badge-grid">
+              <div class="tech-badge">HTML5</div>
+              <div class="tech-badge tech-badge--accent">CSS3</div>
+              <div class="tech-badge">JavaScript</div>
+              <div class="tech-badge tech-badge--accent">React</div>
+              <div class="tech-badge">Node.js</div>
+              <div class="tech-badge tech-badge--accent">Express</div>
+              <div class="tech-badge">MySQL</div>
+              <div class="tech-badge tech-badge--accent">Git</div>
+              <div class="tech-badge">REST APIs</div>
+              <div class="tech-badge tech-badge--accent">Postman</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ SKILLS ══════════ -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <p class="section-label center">Skills</p>
+        <h2 class="section-title center">What I work with</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-block">
+            <div class="skill-icon">🌐</div>
+            <h3>Frontend</h3>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span>HTML &amp; CSS</span>
+                <div class="bar"><div class="bar-fill" data-w="90"></div></div>
+                <span class="pct">90%</span>
+              </div>
+              <div class="skill-row">
+                <span>JavaScript</span>
+                <div class="bar"><div class="bar-fill" data-w="80"></div></div>
+                <span class="pct">80%</span>
+              </div>
+              <div class="skill-row">
+                <span>Responsive Design</span>
+                <div class="bar"><div class="bar-fill" data-w="85"></div></div>
+                <span class="pct">85%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon">⚙️</div>
+            <h3>Backend</h3>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span>Node.js</span>
+                <div class="bar"><div class="bar-fill" data-w="75"></div></div>
+                <span class="pct">75%</span>
+              </div>
+              <div class="skill-row">
+                <span>Express.js</span>
+                <div class="bar"><div class="bar-fill" data-w="70"></div></div>
+                <span class="pct">70%</span>
+              </div>
+              <div class="skill-row">
+                <span>REST APIs</span>
+                <div class="bar"><div class="bar-fill" data-w="75"></div></div>
+                <span class="pct">75%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon">🗄️</div>
+            <h3>Database</h3>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span>MySQL</span>
+                <div class="bar"><div class="bar-fill" data-w="80"></div></div>
+                <span class="pct">80%</span>
+              </div>
+              <div class="skill-row">
+                <span>SQL Joins</span>
+                <div class="bar"><div class="bar-fill" data-w="78"></div></div>
+                <span class="pct">78%</span>
+              </div>
+              <div class="skill-row">
+                <span>Schema Design</span>
+                <div class="bar"><div class="bar-fill" data-w="72"></div></div>
+                <span class="pct">72%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon">🛠️</div>
+            <h3>Tools</h3>
+            <div class="skill-bars">
+              <div class="skill-row">
+                <span>Git &amp; GitHub</span>
+                <div class="bar"><div class="bar-fill" data-w="82"></div></div>
+                <span class="pct">82%</span>
+              </div>
+              <div class="skill-row">
+                <span>VS Code</span>
+                <div class="bar"><div class="bar-fill" data-w="90"></div></div>
+                <span class="pct">90%</span>
+              </div>
+              <div class="skill-row">
+                <span>Postman</span>
+                <div class="bar"><div class="bar-fill" data-w="75"></div></div>
+                <span class="pct">75%</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ PROJECTS ══════════ -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <p class="section-label center">Portfolio</p>
+        <h2 class="section-title center">Internship Projects</h2>
+
+        <div class="projects-grid">
+
+          <article class="project-card" data-category="web">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Flexbox</span>
+              </div>
+              <span class="project-num">WD-01</span>
+            </div>
+            <h3 class="project-title">Responsive Landing Page</h3>
+            <p class="project-desc">
+              A clean, mobile-first landing page for a fictional design studio.
+              Features CSS Grid, Flexbox, animations, and full responsiveness.
+            </p>
+            <div class="project-footer">
+              <a href="#" class="proj-link">Live Demo ↗</a>
+              <a href="https://github.com" target="_blank" class="proj-link proj-link--ghost">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--featured" data-category="web">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">DOM</span>
+                <span class="tag">ES6</span>
+              </div>
+              <span class="project-num">WD-02</span>
+            </div>
+            <h3 class="project-title">To-Do List App</h3>
+            <p class="project-desc">
+              Dynamic To-Do app with vanilla JavaScript. Implements DOM
+              manipulation, event delegation, closures, and local state.
+            </p>  
+            <div class="project-footer">
+              <a href="#" class="proj-link">Live Demo ↗</a>
+              <a href="https://github.com" target="_blank" class="proj-link proj-link--ghost">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">REST</span>
+              </div>
+              <span class="project-num">WD-03</span>
+            </div>
+            <h3 class="project-title">Books REST API</h3>
+            <p class="project-desc">
+              Full CRUD REST API with Express.js. GET, POST, PUT, PATCH,
+              DELETE endpoints, middleware, validation, and error handling.
+            </p>
+            <div class="project-footer">
+              <a href="#" class="proj-link">Postman Docs ↗</a>
+              <a href="https://github.com" target="_blank" class="proj-link proj-link--ghost">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="sql">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">MySQL</span>
+                <span class="tag">DDL</span>
+                <span class="tag">DML</span>
+              </div>
+              <span class="project-num">SQL-01</span>
+            </div>
+            <h3 class="project-title">E-Commerce Database</h3>
+            <p class="project-desc">
+              Normalized MySQL schema with 8 tables, foreign keys, complex
+              queries, aggregate functions, and all JOIN types.
+            </p>
+            <div class="project-footer">
+              <a href="https://github.com" target="_blank" class="proj-link">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">CSS</span>
+                <span class="tag">Media Queries</span>
+              </div>
+              <span class="project-num">WD-04</span>
+            </div>
+            <h3 class="project-title">Responsive Portfolio</h3>
+            <p class="project-desc">
+              Desktop-first site converted to mobile-friendly using media
+              queries, fluid units, and hamburger nav. This very page!
+            </p>
+            <div class="project-footer">
+              <a href="#" class="proj-link">Live Demo ↗</a>
+              <a href="https://github.com" target="_blank" class="proj-link proj-link--ghost">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="sql">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag">SQL</span>
+                <span class="tag">Joins</span>
+                <span class="tag">Aggregates</span>
+              </div>
+              <span class="project-num">SQL-02</span>
+            </div>
+            <h3 class="project-title">Advanced SQL Queries</h3>
+            <p class="project-desc">
+              Complex SELECT queries: INNER/LEFT/RIGHT/FULL JOINs, GROUP BY,
+              HAVING, subqueries, window functions and business reports.
+            </p>
+            <div class="project-footer">
+              <a href="https://github.com" target="_blank" class="proj-link">GitHub ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CONTACT ══════════ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <p class="section-label center">Contact</p>
+          <h2 class="section-title center">Let's work together</h2>
+          <p class="contact-sub">
+            I'm open to internship extensions, freelance projects, and
+            full-time roles. Drop a message — I'll reply within 24h.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-details">
+              <a href="mailto:hrithistar@email.com" class="contact-item">
+                <span class="ci-icon">📧</span>
+                <div>
+                  <div class="ci-label">Email</div>
+                  <div class="ci-val">hrithistar@gmail.com</div>
+                </div>
+              </a>
+              <a href="https://github.com" target="_blank" class="contact-item">
+                <span class="ci-icon">💼</span>
+                <div>
+                  <div class="ci-label">GitHub</div>
+                  <div class="ci-val">github.com/Hrithi28</div>
+                </div>
+              </a>
+              <div class="contact-item">
+                <span class="ci-icon">📍</span>
+                <div>
+                  <div class="ci-label">Location</div>
+                  <div class="ci-val">Chennai, Tamil Nadu</div>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Name</label>
+                  <input type="text"  id="fname" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="femail">Email</label>
+                  <input type="email" id="femail" placeholder="your@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="fmsg">Message</label>
+                <textarea id="fmsg" rows="5" placeholder="Tell me about your project…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                Send Message ✉️
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">
+          © 2024 Hrithika S · Built &amp; deployed with
+          <a href="https://pages.github.com" target="_blank">GitHub Pages</a>
+        </p>
+        <div class="footer-links">
+          <a href="#home">Top ↑</a>
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="mailto:hrithistar@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
